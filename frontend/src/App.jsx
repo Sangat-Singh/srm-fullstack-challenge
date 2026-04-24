@@ -7,7 +7,7 @@ function App() {
   const submitData = async () => {
     const arr = input.split(",").map((item) => item.trim());
 
-    const res = await fetch("http://localhost:5000/bfhl", {
+    const res = await fetch("https://srm-fullstack-challenge-64cn.onrender.com/bfhl", {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
